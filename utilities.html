@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Утилиты — VanillaPipl</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏</text></svg>"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-icon">⛏</div>Vanilla<span>Pipl</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li><li><a href="news.html">Новости</a></li>
+    <li><a href="info.html">Информация</a></li><li><a href="rules.html">Правила</a></li>
+    <li><a href="commands.html">Команды</a></li><li><a href="utilities.html" class="active">Утилиты</a></li><li><a href="contacts.html">Контакты</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">🏠 Главная</a><a href="news.html">📰 Новости</a><a href="info.html">📖 Информация</a>
+  <a href="rules.html">📜 Правила</a><a href="commands.html">⚙️ Команды</a><a href="utilities.html">🧰 Утилиты</a><a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="page-wrapper">
+
+  <div class="page-hero">
+    <div class="section-tag">УЛУЧШИ ИГРУ</div>
+    <h1 class="page-title">🧰 <span>Утилиты</span> и плагины</h1>
+    <p class="page-desc">Рекомендуемые моды и плагины для лучшего опыта на VanillaPipl</p>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <!-- DISCLAIMER -->
+      <div class="card reveal" style="margin-bottom:2.5rem;padding:1.25rem 1.5rem;border-color:rgba(0,255,136,0.2);background:rgba(0,255,136,0.03);display:flex;gap:12px;align-items:flex-start">
+        <span style="font-size:1.3rem;flex-shrink:0">✅</span>
+        <div>
+          <strong style="display:block;margin-bottom:4px;color:var(--text)">Все моды ниже — разрешены</strong>
+          <span style="font-size:0.875rem;color:var(--text-muted)">Эти клиентские моды не дают игрового преимущества и официально разрешены администрацией. Если сомневаешься насчёт другого мода — спроси в Discord.</span>
+        </div>
+      </div>
+
+      <!-- REQUIRED -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1.5rem">
+        <div class="section-tag">ОБЯЗАТЕЛЬНЫЕ</div>
+        <h2 class="section-title" style="font-size:1.2rem">🎙️ <span>Голосовой чат</span></h2>
+      </div>
+
+      <div class="card reveal" style="margin-bottom:2rem;background:linear-gradient(135deg,rgba(0,255,136,0.06),rgba(0,212,255,0.03));border-color:rgba(0,255,136,0.25)">
+        <div style="display:flex;gap:1.25rem;align-items:flex-start">
+          <div style="width:60px;height:60px;background:linear-gradient(135deg,rgba(0,255,136,0.2),rgba(0,212,255,0.1));border:1px solid rgba(0,255,136,0.3);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0">🎙️</div>
+          <div style="flex:1">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem">
+              <h3 style="font-family:'Orbitron',monospace;font-size:1rem;color:var(--text)">Simple Voice Chat</h3>
+              <span style="padding:3px 10px;background:rgba(0,255,136,0.15);border:1px solid rgba(0,255,136,0.35);border-radius:50px;font-size:0.68rem;color:var(--green);font-family:'JetBrains Mono',monospace">УСТАНОВЛЕН НА СЕРВЕРЕ</span>
+            </div>
+            <p style="font-size:0.88rem;color:var(--text-muted);line-height:1.7;margin-bottom:1rem">
+              Голосовой чат прямо в Minecraft! Работает по принципу близости — чем дальше игрок, тем тише его слышно. Поддерживает шёпот (меньший радиус), обычную речь и крик. Идеально для командной работы в шахтах, деревнях и при строительстве.
+            </p>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap">
+              <a href="https://modrinth.com/plugin/simple-voice-chat" target="_blank" rel="noopener" class="util-link">
+                ↓ Скачать на Modrinth
+              </a>
+              <a href="https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat" target="_blank" rel="noopener" class="util-link" style="color:var(--cyan);border-color:rgba(0,212,255,0.3)">
+                ↓ CurseForge
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECOMMENDED CLIENT MODS -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1.5rem">
+        <div class="section-tag">РЕКОМЕНДУЕМЫЕ</div>
+        <h2 class="section-title" style="font-size:1.2rem">⚡ Клиентские <span>оптимизации</span></h2>
+      </div>
+
+      <div class="card-grid-2" style="margin-bottom:2.5rem">
+        <div class="card utility-card reveal">
+          <div class="util-icon">⚡</div>
+          <h3>Sodium</h3>
+          <p>Лучший мод для оптимизации рендеринга. Увеличивает FPS в разы без изменения игровой механики. Абсолютный must-have для комфортной игры.</p>
+          <a href="https://modrinth.com/mod/sodium" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+        <div class="card utility-card reveal">
+          <div class="util-icon">🌊</div>
+          <h3>Lithium</h3>
+          <p>Оптимизирует игровую логику на стороне клиента и сервера. Ускоряет работу ИИ мобов, физику и расчёты без изменения механики игры.</p>
+          <a href="https://modrinth.com/mod/lithium" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+        <div class="card utility-card reveal">
+          <div class="util-icon">🌐</div>
+          <h3>Iris Shaders</h3>
+          <p>Поддержка шейдерпаков для Sodium. Красивые тени, отражения и освещение при сохранении высокого FPS. Необязателен, но визуально украшает игру.</p>
+          <a href="https://modrinth.com/mod/iris" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+        <div class="card utility-card reveal">
+          <div class="util-icon">🗺️</div>
+          <h3>Xaero's Minimap</h3>
+          <p>Удобная мини-карта в углу экрана. Отображает игроков, мобов и точки интереса. Не показывает структуры сквозь блоки — честно!</p>
+          <a href="https://modrinth.com/mod/xaeros-minimap" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+        <div class="card utility-card reveal">
+          <div class="util-icon">📍</div>
+          <h3>Xaero's World Map</h3>
+          <p>Полная карта мира на отдельном экране. Автоматически исследует мир пока ты играешь. Отлично сочетается с мини-картой от того же автора.</p>
+          <a href="https://modrinth.com/mod/xaeros-world-map" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+        <div class="card utility-card reveal">
+          <div class="util-icon">💡</div>
+          <h3>AppleSkin</h3>
+          <p>Показывает насыщение и другую информацию о еде прямо в интерфейсе. Помогает эффективнее управлять голодом персонажа.</p>
+          <a href="https://modrinth.com/mod/appleskin" target="_blank" rel="noopener" class="util-link">↓ Скачать</a>
+        </div>
+      </div>
+
+      <!-- SERVER PLUGINS INFO -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1.5rem">
+        <div class="section-tag">НА СЕРВЕРЕ</div>
+        <h2 class="section-title" style="font-size:1.2rem">🖥️ Серверные <span>плагины</span></h2>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:0.75rem">
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">GriefPrevention</code>
+          <div class="cmd-desc">Защита территорий. Позволяет игрокам самостоятельно защищать свои земли от гриферов.</div>
+        </div>
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">EssentialsX</code>
+          <div class="cmd-desc">Базовый набор команд: /home, /tpa, /msg, /kit и многое другое.</div>
+        </div>
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">Simple Voice Chat</code>
+          <div class="cmd-desc">Голосовой чат в игре с поддержкой близости голоса.</div>
+        </div>
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">Dynmap</code>
+          <div class="cmd-desc">Онлайн веб-карта сервера с отображением игроков в реальном времени.</div>
+        </div>
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">CoreProtect</code>
+          <div class="cmd-desc">Логирование всех действий. Помогает расследовать гриферство и восстанавливать постройки.</div>
+        </div>
+        <div class="cmd-item reveal" style="grid-template-columns:180px 1fr">
+          <code class="cmd-name" style="font-size:0.85rem">LuckPerms</code>
+          <div class="cmd-desc">Система ролей и прав. Управляет тем, что могут делать разные группы игроков.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-logo">Vanilla<span>Pipl</span></div>
+  <p class="footer-subtitle">Ванильный Minecraft сервер • mc.vanillapipl.fun:25926</p>
+  <div class="footer-links">
+    <a href="index.html">Главная</a><a href="news.html">Новости</a><a href="info.html">Информация</a>
+    <a href="rules.html">Правила</a><a href="commands.html">Команды</a><a href="utilities.html">Утилиты</a><a href="contacts.html">Контакты</a>
+  </div>
+  <p class="footer-copy">© 2025 VanillaPipl — Все права защищены</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

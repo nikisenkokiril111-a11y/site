@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Команды — VanillaPipl</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏</text></svg>"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-icon">⛏</div>Vanilla<span>Pipl</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li><li><a href="news.html">Новости</a></li>
+    <li><a href="info.html">Информация</a></li><li><a href="rules.html">Правила</a></li>
+    <li><a href="commands.html" class="active">Команды</a></li><li><a href="utilities.html">Утилиты</a></li><li><a href="contacts.html">Контакты</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">🏠 Главная</a><a href="news.html">📰 Новости</a><a href="info.html">📖 Информация</a>
+  <a href="rules.html">📜 Правила</a><a href="commands.html">⚙️ Команды</a><a href="utilities.html">🧰 Утилиты</a><a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="page-wrapper">
+
+  <div class="page-hero">
+    <div class="section-tag">СПРАВОЧНИК</div>
+    <h1 class="page-title">⚙️ <span>Команды</span> сервера</h1>
+    <p class="page-desc">Полный список доступных команд для удобной игры</p>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <!-- SEARCH HINT -->
+      <div class="card reveal" style="margin-bottom:2rem;padding:1rem 1.5rem;display:flex;align-items:center;gap:12px;background:rgba(0,212,255,0.04);border-color:rgba(0,212,255,0.2)">
+        <span style="font-size:1.2rem">💡</span>
+        <p style="font-size:0.88rem;color:var(--text-muted)">Параметры в <code style="color:var(--cyan);">[квадратных скобках]</code> — необязательные. В <code style="color:var(--green);">&lt;угловых скобках&gt;</code> — обязательные.</p>
+      </div>
+
+      <!-- TELEPORTATION -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1rem">
+        <div class="section-tag">ТЕЛЕПОРТАЦИЯ</div>
+        <h2 class="section-title" style="font-size:1.2rem">🚀 <span>Перемещение</span></h2>
+      </div>
+      <div class="commands-grid" style="margin-bottom:2.5rem">
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/spawn</code>
+          <div class="cmd-desc">Телепортация на спавн сервера. Доступно всем игрокам.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/home [название]</code>
+          <div class="cmd-desc">Телепортация к своей домашней точке. Без параметра — к основной.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/sethome [название]</code>
+          <div class="cmd-desc">Установить домашнюю точку на текущем месте. Можно задать имя.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/delhome &lt;название&gt;</code>
+          <div class="cmd-desc">Удалить сохранённую домашнюю точку.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/homes</code>
+          <div class="cmd-desc">Показать список всех твоих домашних точек.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/tpa &lt;игрок&gt;</code>
+          <div class="cmd-desc">Отправить запрос на телепортацию к другому игроку.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/tpahere &lt;игрок&gt;</code>
+          <div class="cmd-desc">Попросить другого игрока телепортироваться к тебе.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/tpaccept</code>
+          <div class="cmd-desc">Принять входящий запрос на телепортацию.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/tpdeny</code>
+          <div class="cmd-desc">Отклонить входящий запрос на телепортацию.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/back</code>
+          <div class="cmd-desc">Вернуться к предыдущей локации до последней телепортации.</div>
+          <span class="cmd-category">tp</span>
+        </div>
+      </div>
+
+      <!-- CHAT -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1rem">
+        <div class="section-tag">ОБЩЕНИЕ</div>
+        <h2 class="section-title" style="font-size:1.2rem">💬 <span>Чат</span> и общение</h2>
+      </div>
+      <div class="commands-grid" style="margin-bottom:2.5rem">
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/msg &lt;игрок&gt; &lt;текст&gt;</code>
+          <div class="cmd-desc">Отправить личное сообщение другому игроку.</div>
+          <span class="cmd-category">чат</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/reply [текст]</code>
+          <div class="cmd-desc">Ответить на последнее полученное личное сообщение.</div>
+          <span class="cmd-category">чат</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/ignore &lt;игрок&gt;</code>
+          <div class="cmd-desc">Игнорировать сообщения от указанного игрока.</div>
+          <span class="cmd-category">чат</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/list</code>
+          <div class="cmd-desc">Показать список всех игроков, которые сейчас онлайн.</div>
+          <span class="cmd-category">чат</span>
+        </div>
+      </div>
+
+      <!-- PROTECTION -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1rem">
+        <div class="section-tag">ЗАЩИТА</div>
+        <h2 class="section-title" style="font-size:1.2rem">🛡️ <span>Территория</span></h2>
+      </div>
+      <div class="commands-grid" style="margin-bottom:2.5rem">
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/claim</code>
+          <div class="cmd-desc">Защитить текущий чанк. Используй лопату для выделения области.</div>
+          <span class="cmd-category">защита</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/unclaim</code>
+          <div class="cmd-desc">Снять защиту с выделенного участка земли.</div>
+          <span class="cmd-category">защита</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/trust &lt;игрок&gt;</code>
+          <div class="cmd-desc">Дать игроку полный доступ к твоей защищённой территории.</div>
+          <span class="cmd-category">защита</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/untrust &lt;игрок&gt;</code>
+          <div class="cmd-desc">Убрать доступ игрока к твоей территории.</div>
+          <span class="cmd-category">защита</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/claimlist</code>
+          <div class="cmd-desc">Показать список всех твоих защищённых территорий.</div>
+          <span class="cmd-category">защита</span>
+        </div>
+      </div>
+
+      <!-- MISC -->
+      <div class="section-header reveal" style="text-align:left;margin-bottom:1rem">
+        <div class="section-tag">РАЗНОЕ</div>
+        <h2 class="section-title" style="font-size:1.2rem">✨ <span>Прочие</span> команды</h2>
+      </div>
+      <div class="commands-grid">
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/afk</code>
+          <div class="cmd-desc">Пометить себя как AFK (нет за клавиатурой).</div>
+          <span class="cmd-category">разное</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/time</code>
+          <div class="cmd-desc">Показать текущее игровое время суток на сервере.</div>
+          <span class="cmd-category">разное</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/kit starter</code>
+          <div class="cmd-desc">Получить стартовый набор для новых игроков (один раз).</div>
+          <span class="cmd-category">разное</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/rules</code>
+          <div class="cmd-desc">Просмотреть правила сервера прямо в игровом чате.</div>
+          <span class="cmd-category">разное</span>
+        </div>
+        <div class="cmd-item reveal">
+          <code class="cmd-name">/help [страница]</code>
+          <div class="cmd-desc">Показать справку по командам. Можно указать номер страницы.</div>
+          <span class="cmd-category">разное</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-logo">Vanilla<span>Pipl</span></div>
+  <p class="footer-subtitle">Ванильный Minecraft сервер • mc.vanillapipl.fun:25926</p>
+  <div class="footer-links">
+    <a href="index.html">Главная</a><a href="news.html">Новости</a><a href="info.html">Информация</a>
+    <a href="rules.html">Правила</a><a href="commands.html">Команды</a><a href="utilities.html">Утилиты</a><a href="contacts.html">Контакты</a>
+  </div>
+  <p class="footer-copy">© 2025 VanillaPipl — Все права защищены</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

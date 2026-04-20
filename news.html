@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Новости — VanillaPipl</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏</text></svg>"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="logo-icon">⛏</div>
+    Vanilla<span>Pipl</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="news.html" class="active">Новости</a></li>
+    <li><a href="info.html">Информация</a></li>
+    <li><a href="rules.html">Правила</a></li>
+    <li><a href="commands.html">Команды</a></li>
+    <li><a href="utilities.html">Утилиты</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">🏠 Главная</a>
+  <a href="news.html">📰 Новости</a>
+  <a href="info.html">📖 Информация</a>
+  <a href="rules.html">📜 Правила</a>
+  <a href="commands.html">⚙️ Команды</a>
+  <a href="utilities.html">🧰 Утилиты</a>
+  <a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="page-wrapper">
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="section-tag">ЛЕНТА ОБНОВЛЕНИЙ</div>
+    <h1 class="page-title">📰 <span>Новости</span> сервера</h1>
+    <p class="page-desc">Следи за обновлениями, событиями и анонсами VanillaPipl</p>
+  </div>
+
+  <!-- NEWS -->
+  <section>
+    <div class="container">
+
+      <!-- FEATURED NEWS -->
+      <div class="card reveal" style="margin-bottom:2rem;background:linear-gradient(135deg,rgba(0,255,136,0.05),rgba(0,212,255,0.03))">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem">
+          <span style="padding:4px 12px;background:rgba(0,255,136,0.15);border:1px solid rgba(0,255,136,0.4);border-radius:50px;font-size:0.72rem;color:var(--green);font-family:'JetBrains Mono',monospace;letter-spacing:1px">🔥 ГЛАВНОЕ</span>
+          <span style="font-size:0.8rem;color:var(--text-dim);font-family:'JetBrains Mono',monospace">20 апреля 2025</span>
+        </div>
+        <h2 style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--text);margin-bottom:1rem;line-height:1.3">🎉 Официальное открытие VanillaPipl!</h2>
+        <p style="color:var(--text-muted);margin-bottom:1.25rem;font-size:0.95rem;line-height:1.7">
+          Мы рады объявить об официальном запуске нашего ванильного Minecraft сервера! Долгие месяцы подготовки, настройки и тестирования позволили нам создать стабильную и уютную площадку для игры.
+          Сервер работает на актуальной версии Minecraft Java Edition. Мы установили минимум плагинов — только то, что действительно улучшает игровой опыт, не нарушая ванильный дух.
+        </p>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.7">
+          Добро пожаловать на VanillaPipl. Мы ждём тебя! 🌿
+        </p>
+      </div>
+
+      <!-- NEWS GRID -->
+      <div class="news-grid">
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">🎙️</div>
+          <div class="news-card-tag">Обновление</div>
+          <div class="news-card-date">19 апреля 2025</div>
+          <h3>Голосовой чат в игре!</h3>
+          <p>Установили Simple Voice Chat на сервер. Теперь можно общаться с игроками рядом голосом прямо в Minecraft без Discord. Установи мод и попробуй!</p>
+        </div>
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">🗺️</div>
+          <div class="news-card-tag">Новое</div>
+          <div class="news-card-date">19 апреля 2025</div>
+          <h3>Dynmap — карта мира онлайн</h3>
+          <p>Запустили веб-карту сервера Dynmap. Смотри на мир сервера с высоты птичьего полёта, отслеживай онлайн игроков и изучай чужие постройки.</p>
+        </div>
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">🛡️</div>
+          <div class="news-card-tag">Безопасность</div>
+          <div class="news-card-date">18 апреля 2025</div>
+          <h3>Система защиты территорий</h3>
+          <p>Внедрили GriefPrevention — надёжную защиту от гриферов. Зарейти территорию и никто не сможет навредить твоим постройкам.</p>
+        </div>
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">💬</div>
+          <div class="news-card-tag">Сообщество</div>
+          <div class="news-card-date">17 апреля 2025</div>
+          <h3>Discord сервер открыт!</h3>
+          <p>Присоединяйся к нашему Discord! Там можно найти помощь, обсудить планы, поучаствовать в конкурсах и просто поболтать с другими игроками.</p>
+        </div>
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">📱</div>
+          <div class="news-card-tag">Анонс</div>
+          <div class="news-card-date">16 апреля 2025</div>
+          <h3>Telegram канал запущен</h3>
+          <p>Подписывайся на наш Telegram канал. Там публикуем все новости сервера, скриншоты построек игроков и анонсы событий.</p>
+        </div>
+
+        <div class="card news-card reveal">
+          <div class="news-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3rem">⚙️</div>
+          <div class="news-card-tag">Технически</div>
+          <div class="news-card-date">15 апреля 2025</div>
+          <h3>Оптимизация и настройка</h3>
+          <p>Провели масштабную оптимизацию сервера: настроили параметры производительности, оптимизировали генерацию чанков и устранили возможные источники лагов.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-logo">Vanilla<span>Pipl</span></div>
+  <p class="footer-subtitle">Ванильный Minecraft сервер • mc.vanillapipl.fun:25926</p>
+  <div class="footer-links">
+    <a href="index.html">Главная</a><a href="news.html">Новости</a><a href="info.html">Информация</a>
+    <a href="rules.html">Правила</a><a href="commands.html">Команды</a><a href="utilities.html">Утилиты</a><a href="contacts.html">Контакты</a>
+  </div>
+  <p class="footer-copy">© 2025 VanillaPipl — Все права защищены</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

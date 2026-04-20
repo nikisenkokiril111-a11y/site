@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Контакты — VanillaPipl</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏</text></svg>"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-icon">⛏</div>Vanilla<span>Pipl</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li><li><a href="news.html">Новости</a></li>
+    <li><a href="info.html">Информация</a></li><li><a href="rules.html">Правила</a></li>
+    <li><a href="commands.html">Команды</a></li><li><a href="utilities.html">Утилиты</a></li><li><a href="contacts.html" class="active">Контакты</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">🏠 Главная</a><a href="news.html">📰 Новости</a><a href="info.html">📖 Информация</a>
+  <a href="rules.html">📜 Правила</a><a href="commands.html">⚙️ Команды</a><a href="utilities.html">🧰 Утилиты</a><a href="contacts.html">📞 Контакты</a>
+</div>
+
+<div class="page-wrapper">
+
+  <div class="page-hero">
+    <div class="section-tag">СВЯЗЬ С НАМИ</div>
+    <h1 class="page-title">📞 <span>Контакты</span></h1>
+    <p class="page-desc">Найди нас в соцсетях, задай вопрос или сообщи о проблеме</p>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <!-- MAIN CONTACT CARDS -->
+      <div class="contact-cards" style="margin-bottom:3rem">
+
+        <!-- Telegram Channel -->
+        <div class="card contact-card reveal">
+          <div class="contact-icon tg">📢</div>
+          <h3>Telegram Канал</h3>
+          <p>Новости сервера, скриншоты от игроков, анонсы событий и обновлений. Подписывайся, чтобы ничего не пропустить!</p>
+          <a href="https://t.me/vanillapipl" target="_blank" rel="noopener" class="btn btn-outline-green" style="font-size:0.75rem;padding:10px 20px">
+            ✈ Открыть канал
+          </a>
+        </div>
+
+        <!-- Discord -->
+        <div class="card contact-card reveal">
+          <div class="contact-icon ds">🎮</div>
+          <h3>Discord Сервер</h3>
+          <p>Основная площадка комьюнити. Чаты, голосовые каналы, жалобы, предложения, поиск тиммейтов и просто общение!</p>
+          <a href="https://discord.gg/vanillapipl" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size:0.75rem;padding:10px 20px">
+            ⬡ Войти в Discord
+          </a>
+        </div>
+
+        <!-- Telegram Bot (future) -->
+        <div class="card contact-card reveal" style="position:relative;overflow:hidden">
+          <div style="position:absolute;top:14px;right:14px;padding:3px 10px;background:rgba(255,200,0,0.1);border:1px solid rgba(255,200,0,0.3);border-radius:50px;font-size:0.68rem;color:#ffc107;font-family:'JetBrains Mono',monospace">СКОРО</div>
+          <div class="contact-icon bot">🤖</div>
+          <h3>Telegram Бот</h3>
+          <p>В разработке! Бот для доната, управления аккаунтом и получения информации о сервере прямо в Telegram.</p>
+          <button class="btn btn-outline-green" style="font-size:0.75rem;padding:10px 20px;opacity:0.5;cursor:not-allowed" disabled>
+            🔧 В разработке
+          </button>
+        </div>
+
+      </div>
+
+      <!-- HOW TO REPORT -->
+      <div class="section-header reveal">
+        <div class="section-tag">ПОДДЕРЖКА</div>
+        <h2 class="section-title">Как <span>связаться</span> с нами?</h2>
+      </div>
+
+      <div class="card-grid-2" style="margin-bottom:3rem">
+        <div class="card reveal">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem">🚨</div>
+          <h3 style="font-family:'Orbitron',monospace;font-size:0.9rem;margin-bottom:0.5rem">Сообщить о нарушении</h3>
+          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem">
+            Если тебя обидели, сгрифили или ты заметил читера — создай тикет в нашем Discord. 
+            Прикрепи скриншоты или запись. Мы рассматриваем жалобы в течение 24 часов.
+          </p>
+          <a href="https://discord.gg/vanillapipl" target="_blank" rel="noopener" class="util-link">
+            → Открыть Discord
+          </a>
+        </div>
+        <div class="card reveal">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem">💡</div>
+          <h3 style="font-family:'Orbitron',monospace;font-size:0.9rem;margin-bottom:0.5rem">Предложить идею</h3>
+          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem">
+            Есть идея для улучшения сервера? Расскажи нам в Discord в канале #предложения. 
+            Лучшие идеи мы обсуждаем вместе с комьюнити и воплощаем в жизнь.
+          </p>
+          <a href="https://discord.gg/vanillapipl" target="_blank" rel="noopener" class="util-link">
+            → Написать идею
+          </a>
+        </div>
+        <div class="card reveal">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem">🐛</div>
+          <h3 style="font-family:'Orbitron',monospace;font-size:0.9rem;margin-bottom:0.5rem">Нашёл баг?</h3>
+          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem">
+            Обнаружил дюп или технический баг? Сообщи нам — не злоупотребляй. 
+            За честный репорт критического бага мы поблагодарим особо!
+          </p>
+          <a href="https://t.me/vanillapipl" target="_blank" rel="noopener" class="util-link" style="color:var(--cyan);border-color:rgba(0,212,255,0.3)">
+            → Telegram канал
+          </a>
+        </div>
+        <div class="card reveal">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem">🤝</div>
+          <h3 style="font-family:'Orbitron',monospace;font-size:0.9rem;margin-bottom:0.5rem">Стать частью команды</h3>
+          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem">
+            Хочешь помогать развивать сервер? Нам периодически нужны модераторы и помощники. 
+            Напиши нам в Discord и расскажи о себе!
+          </p>
+          <a href="https://discord.gg/vanillapipl" target="_blank" rel="noopener" class="util-link">
+            → Написать в Discord
+          </a>
+        </div>
+      </div>
+
+      <!-- IP REMINDER -->
+      <div class="card reveal" style="text-align:center;padding:2.5rem;background:linear-gradient(135deg,rgba(0,255,136,0.05),rgba(0,212,255,0.03))">
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;font-family:'JetBrains Mono',monospace;letter-spacing:1px">IP СЕРВЕРА</p>
+        <div class="ip-block" style="display:inline-flex;margin:0 auto">
+          <div>
+            <span class="ip-label">ПОДКЛЮЧИСЬ ПРЯМО СЕЙЧАС</span><br/>
+            <span class="ip-address">mc.vanillapipl.fun:25926</span>
+          </div>
+          <button class="ip-copy-btn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Копировать
+          </button>
+        </div>
+        <p style="font-size:0.82rem;color:var(--text-dim);margin-top:1rem">
+          Статус: <span class="server-status">Проверка...</span> &nbsp;•&nbsp; Онлайн: <span class="player-count">...</span> игроков
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="footer-logo">Vanilla<span>Pipl</span></div>
+  <p class="footer-subtitle">Ванильный Minecraft сервер • mc.vanillapipl.fun:25926</p>
+  <div class="footer-links">
+    <a href="index.html">Главная</a><a href="news.html">Новости</a><a href="info.html">Информация</a>
+    <a href="rules.html">Правила</a><a href="commands.html">Команды</a><a href="utilities.html">Утилиты</a><a href="contacts.html">Контакты</a>
+  </div>
+  <p class="footer-copy">© 2025 VanillaPipl — Все права защищены</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
